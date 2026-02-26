@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+.conda/
+.envrc/
+
+# Conda
+conda-meta/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Model weights
+*.ckpt
+*.safetensors
+*.pt
+*.bin
+
+# Diffusers cache
+.cache/
+hf_home/
+huggingface/
+
+# Outputs
+outputs/
+generated/
